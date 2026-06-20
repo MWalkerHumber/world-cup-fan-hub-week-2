@@ -9,7 +9,6 @@ import java.time.LocalDateTime;
 
 @Data
 @AllArgsConstructor
-@NoArgsConstructor
 public class WatchEvent {
 
     private Long id;
@@ -22,4 +21,6 @@ public class WatchEvent {
     private Integer capacity;
     private Match match;
 
+    public WatchEvent() {
+    }
 }
